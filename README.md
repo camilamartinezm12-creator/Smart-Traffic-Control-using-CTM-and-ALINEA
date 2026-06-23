@@ -169,9 +169,9 @@ The command window also displays the Total Time Spent results for both scenarios
 
 ## Author
 
-Camila Andrea Martínez Montes
-Miguel Angel Gonzalez Guevara
-Raghad Sleiman
+Camila Andrea Martínez Montes 
+// Miguel Angel Gonzalez Guevara
+// Raghad Sleiman
 
 ## License
 
